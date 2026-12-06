@@ -1,0 +1,10 @@
+streamlit
+PyPDF2
+spacy
+wordcloud
+matplotlib
+reportlab
+pandas
+numpy
+pillow
+regex
